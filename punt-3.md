@@ -1,1 +1,1 @@
-## Represent each document with a word-cloud.
+## Represent the results of a query with a word-cloud.
