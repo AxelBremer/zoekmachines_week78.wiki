@@ -1,1 +1,0 @@
-## Represent the results of a query with a word-cloud.
