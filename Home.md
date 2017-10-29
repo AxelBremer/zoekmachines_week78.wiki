@@ -13,4 +13,4 @@ The following image shows the final implementation of the search engine, display
 
 Made by Axel Bremer (11023325), Emma van Hees (10763716), Rochelle Choenni (10999949) and Tim de Haan (11029668)
 
-Link to the presentation: https://www.sharelatex.com/project/59de840c34a0c3712b428343/output/output.pdf?compileGroup=standard&clsiserverid=clsi2-29&popupDownload=true 
+Link to the presentation: https://www.sharelatex.com/project/59de840c34a0c3712b428343/output/output.pdf?compileGroup=standard&clsiserverid=clsi2-29
