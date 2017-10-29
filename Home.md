@@ -1,11 +1,11 @@
 Welcome to the wiki page of the Grappa_78 search engine. This wiki is divided into the following six sections:
 
-- [SERP](https://github.com/AxelBremer/zoekmachines_week_5/wiki/punt-1)
-- [Advanced search](https://github.com/AxelBremer/zoekmachines_week_5/wiki/punt-2)
-- [Wordcloud](https://github.com/AxelBremer/zoekmachines_week_5/wiki/punt-3)
-- [Timeline](https://github.com/AxelBremer/zoekmachines_week_5/wiki/punt-4)
-- [Faceted Search](https://github.com/AxelBremer/zoekmachines_week_5/wiki/punt-5)
-- [Evaluation of the results using Cohen's kappa measure](https://github.com/AxelBremer/zoekmachines_week_5/wiki/punt-6)
+- [SERP](https://github.com/AxelBremer/zoekmachines_week_5/wiki/1.-Result-page-(SERP))
+- [Advanced search](https://github.com/AxelBremer/zoekmachines_week_5/wiki/2.-Advanced-search)
+- [Wordcloud](https://github.com/AxelBremer/zoekmachines_week_5/wiki/3.-Word-cloud)
+- [Timeline](https://github.com/AxelBremer/zoekmachines_week_5/wiki/4.-Timeline)
+- [Faceted Search](https://github.com/AxelBremer/zoekmachines_week_5/wiki/5.-Faceted-search)
+- [Evaluation of the results using Cohen's kappa measure](https://github.com/AxelBremer/zoekmachines_week_5/wiki/6.-Evaluation-of-the-system)
 
 Made by Axel Bremer (11023325), Emma van Hees (10763716), Rochelle Choenni (10999949) and Tim de Haan (11029668)
 
