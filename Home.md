@@ -1,11 +1,11 @@
 Welcome to the wiki page of the Grappa_78 search engine. The engine is able to search across a collection of documents that appeared on Reuters in 1987. This wiki is divided into the following six sections:
 
-- [SERP](https://github.com/AxelBremer/zoekmachines_week_5/wiki/1.-Result-page-(SERP))
-- [Advanced search](https://github.com/AxelBremer/zoekmachines_week_5/wiki/2.-Advanced-search)
-- [Wordcloud](https://github.com/AxelBremer/zoekmachines_week_5/wiki/3.-Word-cloud)
-- [Timeline](https://github.com/AxelBremer/zoekmachines_week_5/wiki/4.-Timeline)
-- [Faceted Search](https://github.com/AxelBremer/zoekmachines_week_5/wiki/5.-Faceted-search)
-- [Evaluation of the system](https://github.com/AxelBremer/zoekmachines_week_5/wiki/6.-Evaluation-of-the-system)
+- [SERP](https://github.com/AxelBremer/zoekmachines_week_78/wiki/1.-Result-page-(SERP))
+- [Advanced search](https://github.com/AxelBremer/zoekmachines_week_78/wiki/2.-Advanced-search)
+- [Wordcloud](https://github.com/AxelBremer/zoekmachines_week_78/wiki/3.-Word-cloud)
+- [Timeline](https://github.com/AxelBremer/zoekmachines_week_78/wiki/4.-Timeline)
+- [Faceted Search](https://github.com/AxelBremer/zoekmachines_week_78/wiki/5.-Faceted-search)
+- [Evaluation of the system](https://github.com/AxelBremer/zoekmachines_week_78/wiki/6.-Evaluation-of-the-system)
 
 The following image shows the final implementation of the search engine, displaying the results, a wordcloud and a timeline. 
 
