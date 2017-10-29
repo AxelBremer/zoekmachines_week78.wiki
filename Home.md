@@ -1,7 +1,7 @@
 Welcome to the wiki page of the Grappa_78 search engine. The engine is able to search across a collection of documents that appeared on Reuters in 1987. This wiki is divided into the following six sections:
 
 - [SERP](https://github.com/AxelBremer/zoekmachines_week_78/wiki/1.-Result-page-(SERP))
-- [Advanced search](https://github.com/AxelBremer/zoekmachines_week_78/wiki/2.-Advanced-search)
+- [Advanced search](https://github.com/AxelBremer/zoekmachines_week78/wiki/2.-Advanced-search)
 - [Wordcloud](https://github.com/AxelBremer/zoekmachines_week_78/wiki/3.-Word-cloud)
 - [Timeline](https://github.com/AxelBremer/zoekmachines_week_78/wiki/4.-Timeline)
 - [Faceted Search](https://github.com/AxelBremer/zoekmachines_week_78/wiki/5.-Faceted-search)
