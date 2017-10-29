@@ -5,7 +5,7 @@ Welcome to the wiki page of the Grappa_78 search engine. This wiki is divided in
 - [Wordcloud](https://github.com/AxelBremer/zoekmachines_week_5/wiki/3.-Word-cloud)
 - [Timeline](https://github.com/AxelBremer/zoekmachines_week_5/wiki/4.-Timeline)
 - [Faceted Search](https://github.com/AxelBremer/zoekmachines_week_5/wiki/5.-Faceted-search)
-- [Evaluation of the results using Cohen's kappa measure](https://github.com/AxelBremer/zoekmachines_week_5/wiki/6.-Evaluation-of-the-system)
+- [Evaluation of the system](https://github.com/AxelBremer/zoekmachines_week_5/wiki/6.-Evaluation-of-the-system)
 
 Made by Axel Bremer (11023325), Emma van Hees (10763716), Rochelle Choenni (10999949) and Tim de Haan (11029668)
 
